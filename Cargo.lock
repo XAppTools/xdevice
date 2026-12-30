@@ -2596,25 +2596,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "xlocale"
-version = "0.1.0"
-source = "git+https://github.com/XAppTools/xlocale.git#9b29552424c2d5ae20e9b30d57db31d2166797f8"
-dependencies = [
- "xlocale-macros",
-]
-
-[[package]]
-name = "xlocale-macros"
-version = "0.1.0"
-source = "git+https://github.com/XAppTools/xlocale.git#9b29552424c2d5ae20e9b30d57db31d2166797f8"
-dependencies = [
- "proc-macro2",
- "quote",
- "syn 2.0.119",
-]
-
-[[package]]
-name = "xusb"
+name = "xdevice"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -2630,6 +2612,24 @@ dependencies = [
  "tokio",
  "uuid",
  "xlocale",
+]
+
+[[package]]
+name = "xlocale"
+version = "0.1.0"
+source = "git+https://github.com/XAppTools/xlocale.git#9b29552424c2d5ae20e9b30d57db31d2166797f8"
+dependencies = [
+ "xlocale-macros",
+]
+
+[[package]]
+name = "xlocale-macros"
+version = "0.1.0"
+source = "git+https://github.com/XAppTools/xlocale.git#9b29552424c2d5ae20e9b30d57db31d2166797f8"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 2.0.119",
 ]
 
 [[package]]

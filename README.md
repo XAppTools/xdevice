@@ -1,4 +1,4 @@
-# xusb
+# xdevice
 
 USB device support, developer images and screen mirroring for iOS devices.
 
